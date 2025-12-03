@@ -1,0 +1,8 @@
+{
+  "name": "College Community Hub",
+  "description": "A comprehensive platform for college students to connect, buy/sell resources, view events, and verify identities using AI-powered ID analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
